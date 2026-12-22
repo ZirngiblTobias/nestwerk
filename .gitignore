@@ -1,0 +1,25 @@
+# Abhängigkeiten (werden per npm install / npm ci neu geladen)
+node_modules/
+
+# Lokale Datenbank und Backups – enthalten private Finanzdaten!
+data/
+*.db
+*.db-shm
+*.db-wal
+nestwerk-backup*.json
+*.tar.gz
+
+# Persönliche Einstellungen und Passwörter
+.env
+
+# System- und Editor-Dateien
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+npm-debug.log*
+demo/dist/
+*.sqlite*
+*.pem
+secret.key
+__pycache__/

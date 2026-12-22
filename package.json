@@ -1,0 +1,25 @@
+{
+  "name": "nestwerk",
+  "version": "0.3.2",
+  "private": true,
+  "description": "Selbst gehostete App für den gemeinsamen Haushalt: Pinnwand, Putzplan, Einkaufsliste und geteilte Ausgaben",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "build:demo": "node demo/build.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "sql.js": "^1.17.0"
+  }
+}

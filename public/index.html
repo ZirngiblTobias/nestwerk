@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3ed" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15110e" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Nestwerk">
+  <meta name="description" content="Euer gemeinsamer Haushalt – selbst gehostet">
+  <title>Nestwerk</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body>
+  <!-- Anmeldung, Einrichtung und Einladung werden hier gezeichnet -->
+  <div id="auth" class="auth" hidden></div>
+
+  <!-- Kinder-Ansicht (nach Anmeldung per PIN) -->
+  <div id="kidView" class="shell kid-view" hidden></div>
+
+  <!-- Die eigentliche App -->
+  <div id="shell" class="shell" hidden>
+    <header class="topbar">
+      <div>
+        <p class="household" id="householdName"></p>
+        <h1 id="viewTitle">Pinnwand</h1>
+      </div>
+      <button id="meButton" class="me-button" type="button" aria-label="Mein Profil"></button>
+    </header>
+    <main id="view" class="view"></main>
+  </div>
+
+  <button id="fab" class="fab" type="button" hidden></button>
+
+  <!-- "Mehr" erreicht man über den eigenen Avatar oben rechts -->
+  <nav id="tabbar" class="tabbar" aria-label="Bereiche" hidden>
+    <a href="#pinnwand" data-tab="pinnwand"><svg aria-hidden="true"><use href="/icons.svg#i-message-square-text"></use></svg><span class="label">Pinnwand</span></a>
+    <a href="#putzplan" data-tab="putzplan"><svg aria-hidden="true"><use href="/icons.svg#i-sparkles"></use></svg><span class="label">Putzplan</span><span class="dot" hidden></span></a>
+    <a href="#essen" data-tab="essen"><svg aria-hidden="true"><use href="/icons.svg#i-utensils"></use></svg><span class="label">Essen</span></a>
+    <a href="#einkauf" data-tab="einkauf"><svg aria-hidden="true"><use href="/icons.svg#i-shopping-cart"></use></svg><span class="label">Einkauf</span><span class="dot" hidden></span></a>
+    <a href="#finanzen" data-tab="finanzen"><svg aria-hidden="true"><use href="/icons.svg#i-wallet"></use></svg><span class="label">Finanzen</span></a>
+  </nav>
+
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+  <!-- Ein Bottom-Sheet für alle Formulare; der Inhalt wird per JavaScript eingesetzt -->
+  <dialog id="sheet" class="sheet"><div class="sheet-inner"><div class="sheet-grip"></div><div id="sheetContent"></div></div></dialog>
+
+  <dialog id="confirmDialog" class="confirm">
+    <h2 id="confirmTitle">Bist du sicher?</h2>
+    <p id="confirmText"></p>
+    <div class="sheet-actions">
+      <button type="button" class="btn btn-ghost" id="confirmCancel">Abbrechen</button>
+      <button type="button" class="btn btn-primary" id="confirmOk">Ja</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

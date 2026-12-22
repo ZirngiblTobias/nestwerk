@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log
+.git
+.github
+.env
+data
+docs
+test
+*.zip
+*.db
+*.db-*
+.DS_Store
+demo
