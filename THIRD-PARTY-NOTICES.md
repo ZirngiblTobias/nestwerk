@@ -54,6 +54,10 @@ SOFTWARE.
 
 ## npm-Abhängigkeiten
 
+Diese Pakete liegen nicht im Repository, sondern werden bei der Installation geladen:
+
 - [Express](https://expressjs.com) – MIT-Lizenz
-- [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) – MIT-Lizenz
+- [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) – MIT-Lizenz, enthält [SQLite](https://sqlite.org/copyright.html) (gemeinfrei)
 - Nur für die Browser-Demo: [sql.js](https://github.com/sql-js/sql.js) – MIT-Lizenz, [esbuild](https://esbuild.github.io) – MIT-Lizenz
+
+Die Pakete, die sie mitbringen, stehen unter MIT, ISC, BSD und Apache 2.0. Nach der Installation liegen alle Lizenztexte in `node_modules/<Paket>/`.
