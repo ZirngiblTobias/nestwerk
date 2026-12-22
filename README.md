@@ -109,6 +109,10 @@ Node.js 22 oder neuer. Technik: Node.js, Express 5, SQLite (better-sqlite3), Van
 | [docs/API.md](docs/API.md) | Alle HTTP-Endpunkte |
 | [docs/GITHUB-VEROEFFENTLICHEN.md](docs/GITHUB-VEROEFFENTLICHEN.md) | Projekt auf GitHub bringen |
 
+## Entstehung
+
+Idee, Konzept und Funktionsumfang stammen von mir, ebenso der Rahmen: eigener Server oder Programm, alle Daten lokal. Softwarearchitektur, Code, Tests, Texte und Grafiken sind nach meinen Vorgaben mit KI entstanden (Claude Opus 5.6, Vibe Coding). Der Code ist automatisch getestet, aber nicht vollständig von einem Menschen geprüft.
+
 ## Lizenz
 
 [MIT](LICENSE). Icons von [Lucide](https://lucide.dev) (ISC), siehe [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
