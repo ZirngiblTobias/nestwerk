@@ -37,7 +37,7 @@ Die mitgelieferte `.gitignore` schließt all das bereits aus. Trotzdem nach dem 
 
 | Datei | Was ändern |
 |-------|-----------|
-| `LICENSE` | Den Namen in `Copyright (c) 2026 Tobi` – so, wie du genannt werden willst |
+| `LICENSE` | Den Namen in `Copyright (c) 2026 Tobias Zirngibl` – so, wie du genannt werden willst |
 | `README.md` und `docs/INSTALLATION.md` | `DEIN-NAME` in den `git clone`-Befehlen durch deinen GitHub-Benutzernamen ersetzen |
 
 **Zur Lizenz:** Mitgeliefert ist die MIT-Lizenz – sehr freizügig: Jeder darf den Code nutzen und verändern, solange der Lizenzhinweis erhalten bleibt, und du haftest für nichts. Wenn du möchtest, dass Änderungen anderer ebenfalls offen bleiben müssen, wäre die GPL-3.0 eine Alternative. Übersicht: [choosealicense.com](https://choosealicense.com/). Ohne Lizenzdatei darf rechtlich niemand den Code verwenden – auch dann nicht, wenn das Repository öffentlich ist.
