@@ -111,7 +111,7 @@ Node.js 22 oder neuer. Technik: Node.js, Express 5, SQLite (better-sqlite3), Van
 
 ## Entstehung
 
-Idee, Konzept und Funktionsumfang stammen von mir, ebenso der Rahmen: eigener Server oder Programm, alle Daten lokal. Softwarearchitektur, Code, Tests, Texte und Grafiken sind nach meinen Vorgaben mit KI entstanden (Claude Opus 5.6, Vibe Coding). Der Code ist automatisch getestet, aber nicht vollständig von einem Menschen geprüft.
+Idee, Konzept und Funktionsumfang stammen von mir, ebenso der Rahmen: eigener Server, alle Daten lokal. Softwarearchitektur, Code, Tests, Texte und Grafiken sind nach meinen Vorgaben mit KI entstanden (Claude Opus 5.6, Vibe Coding). Der Code ist automatisch getestet, aber nicht vollständig von einem Menschen geprüft.
 
 ## Lizenz
 
